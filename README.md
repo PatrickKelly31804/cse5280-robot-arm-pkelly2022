@@ -41,3 +41,6 @@ Increasing the number of clusters makes the robot react to more localized flows.
 ## Conclusion
 
 This project demonstrates a closed-loop system where perception, prediction, and control interact dynamically. Even a simple prediction model allows the robot to meaningfully disrupt evacuation behavior.
+
+## Video
+Submitted separately as required by the assignment.
